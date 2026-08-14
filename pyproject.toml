@@ -1,0 +1,22 @@
+[project]
+name = "classificationoflogs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "PRADEEPKUMARBC", email = "pradeepkumarbc138@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter>=1.1.1",
+    "pandas>=3.0.5",
+    "scikit-learn>=1.9.0",
+    "sentence-transformers>=5.7.0",
+]
+
+[project.scripts]
+classificationoflogs = "classificationoflogs:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
